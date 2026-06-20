@@ -1,0 +1,1 @@
+export const SERVER_URL = "https://server1.webapp.org.in/erp/student-login.php";
